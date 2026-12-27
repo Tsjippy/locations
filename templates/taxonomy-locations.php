@@ -52,14 +52,14 @@ function displayLocationTax()
 
         //only show the map if logged in
         if (is_user_logged_in()) {
-            $mapName            = $name . "_map";
-            $mapId                = SETTINGS[$mapName] ?? false;
+            $mapName    = $name . "_map";
+            $mapId      = SETTINGS[$mapName] ?? false;
 
             if (is_numeric($mapId)) {
                 //Show the map of this category
                 ?>
                 <div style='margin-bottom:25px;'>
-                    <?php echo wp_kses_post(do_shortcode("[ultimate_maps id='$mapId']"));
+                    <?php echo wp_kses_post(do_shortcode("[ultimate_maps id='$mapId']"));?>
                 </div>
                 <?php
             }
