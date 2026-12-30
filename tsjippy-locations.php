@@ -7,8 +7,8 @@ namespace TSJIPPY\LOCATIONS;
  * Description:          This plugin adds a custom post type 'locations'.Locations can be used to share shops, hotels etc. They will bevisible on a map. It adds one shortcode: <code>[ministry_description name=SOMENAME]</code>
  * Version:              10.8.9
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/
  * Tested:               7.2
